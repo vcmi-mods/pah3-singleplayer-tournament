@@ -60,10 +60,7 @@
 					"val" : 100,
 					"limiters" :
 					[
-						{
-						"type":"CREATURE_TYPE_LIMITER",
-						"parameters": [ "battleDodo", false ]
-						}
+						{"type": "CREATURE_TYPE_LIMITER", "creature": "battleDodo", "includeUpgrades": false}
 					]
 				},
 				"battleDodoResistAura" :
@@ -72,10 +69,7 @@
 					"val" : 100,
 					"limiters" :
 					[
-						{
-						"type":"CREATURE_TYPE_LIMITER",
-						"parameters": [ "battleDodo", false ]
-						}
+						{"type": "CREATURE_TYPE_LIMITER", "creature": "battleDodo", "includeUpgrades": false}
 					]
 				}
 			}
@@ -246,7 +240,7 @@
 					"type" : "CASTS",
 					"propagator" : "HERO",
 					"val" : 3,
-					"limiters" : [  "allOf", { "type" : "CREATURE_TYPE_LIMITER", "parameters": [ "arquebusier", true ] } ]
+					"limiters" : [  "allOf", {"type": "CREATURE_TYPE_LIMITER", "creature": "arquebusier", "includeUpgrades": true} ]
 				},
 				"castSand" :
 				{
@@ -255,7 +249,7 @@
 					"propagator" : "HERO",
 					"type" : "ENCHANTER",
 					"val" : 2,
-					"limiters": [  "allOf", { "type" : "CREATURE_TYPE_LIMITER", "parameters": [ "arquebusier", true ] } ]
+					"limiters": [  "allOf", {"type": "CREATURE_TYPE_LIMITER", "creature": "arquebusier", "includeUpgrades": true} ]
 				}
 			}
 		}
@@ -297,10 +291,7 @@
 					"addInfo" : 1000000,
 					"limiters" :
 					[
-						{
-							"type" : "CREATURE_TYPE_LIMITER",
-							"parameters" : [ "cameraObscuraCreature", true ]
-						}
+						{"type": "CREATURE_TYPE_LIMITER", "creature": "cameraObscuraCreature", "includeUpgrades": true}
 					]
 				}
 			}
@@ -344,7 +335,7 @@
 					"limiters":
 					[
 						"allOf", 
-						{ "type" : "CREATURE_TYPE_LIMITER", "parameters": [ "fireNewt", true ] },
+						{"type": "CREATURE_TYPE_LIMITER", "creature": "fireNewt", "includeUpgrades": true},
 						{ "type" : "HAS_ANOTHER_BONUS_LIMITER", "parameters" : [ "FIRE_SHIELD" ] }
 					]
 				}

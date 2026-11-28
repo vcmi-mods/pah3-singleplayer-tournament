@@ -3,7 +3,7 @@
 	"description" : "Submods required for each map in each season of the tournament and starting saves.<br>More info in the pinned messages on this channel: https://discord.com/channels/298106089885401090/1096866734142656522 on the vcmi Discord server: https://discord.gg/chBT42V<br>and in Polish in this thread in the Behemoth's Lair: http://imperium.heroes.net.pl/temat/5479",
 	"author" : "Warzyw647",
 	"contact" : "Warzyw647 on heroes-themed Discords",
-	"version" : "20.7",
+	"version" : "20.8",
 	"modType" : "Other",
 	"depends" :
 	[
@@ -13,6 +13,12 @@
 	],
 	"changelog" :
 	{
+		"20.8" : [
+			"VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MAX -> AT_LEAST.",
+			"Migrated Enchanted, Rebirth, Death Stare, Destruction to COMBAT_EVENT_TRIGGER definitions.",
+			"Migrated Acid Breath to SPELL_AFTER_ATTACK and SPECIFIC_SPELL_POWER.",
+			"Updated creature limiters to named creature and includeUpgrades fields."
+		],
 		"9.1" : [ "initial release", "Map 1 of season 9"],
 		"9.1.1" : [ "minor fixes in s9m1" ],
 		"9.1.2" : [ "added links to the tournament communication channels" ],

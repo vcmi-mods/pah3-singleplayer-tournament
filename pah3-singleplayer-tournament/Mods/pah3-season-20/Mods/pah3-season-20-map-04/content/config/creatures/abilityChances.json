@@ -17,10 +17,7 @@
 				"val" : 1
 			},
 			"rebirth" : 
-			{
-				"type" : "REBIRTH",
-				"val" : 100
-			},
+			{"type": "COMBAT_EVENT_TRIGGER", "val": 100, "subtype": "rebirth", "addInfo": {"guaranteed": false}},
 			"immuneToFire" :
 			{
 				"type" : "SPELL_SCHOOL_IMMUNITY",
@@ -41,7 +38,7 @@
 			{
 				"type" : "MORALE",
 				"val" : 3,
-				"valueType" : "INDEPENDENT_MAX"
+				"valueType" : "AT_LEAST"
 			}
 		 }
 	},
@@ -53,7 +50,7 @@
 			{
 				"type" : "MORALE",
 				"val" : 3,
-				"valueType" : "INDEPENDENT_MAX"
+				"valueType" : "AT_LEAST"
 			}
 		 }
 	},
@@ -62,11 +59,7 @@
 		"abilities":
 		{
 			"deathStare" : 
-			{
-				"type" : "DEATH_STARE",
-				"subtype" : "deathStareGorgon",
-				"val" : 100
-			}
+			{"type": "COMBAT_EVENT_TRIGGER", "subtype": "deathStare", "val": 100, "addInfo": {"situation": "melee"}}
 		}
 	},
 	"core:masterGenie" :
@@ -282,11 +275,8 @@
 				"type" : "TWO_HEX_ATTACK_BREATH"
 			},
 			"acidBreath" :
-			{
-				"type" : "ACID_BREATH",
-				"val" : 25,
-				"addInfo" : 100
-			},
+			{"type": "SPELL_AFTER_ATTACK", "val": 100, "subtype": "acidBreathDamage"},
+"acidBreathV18" : {"type": "SPECIFIC_SPELL_POWER", "val": 25, "subtype": "acidBreathDamage"},
 			"reduceDefence" :
 			{
 				"type" : "SPELL_AFTER_ATTACK",

@@ -8,14 +8,9 @@
 			"snortImmunity" : { "type" : "SPELL_IMMUNITY", "subtype" : "spell.deathStare" },
 			"paralyzeImmunity" : { "type" : "SPELL_IMMUNITY", "subtype" : "spell.paralyze" },
 			"backupRegen" : { "type" : "HP_REGENERATION", "val" : 100000, "valueType" : "BASE_NUMBER" },
-			"protectTheHive" : { "type" : "ENCHANTED", "subtype" : "spell.symbiosishive", "val" : 4, "addInfo" : 1 },
+			"protectTheHive" : {"type": "COMBAT_EVENT_TRIGGER", "subtype": "enchanted", "val": 1, "addInfo": {"spell": "spell.symbiosishive", "massive": true}},
 			"massWaspSwarm" :
-			{
-				"type" : "ENCHANTED", "subtype" : "new-monsters-pack.kurek-creatures.new-content-for-neutral.wasps:spell.waspswarmability", "val" : 4, "addInfo" : 1,
-				"propagator" : "BATTLE_WIDE",
-				"propagationUpdater" : "BONUS_OWNER_UPDATER",
-				"limiters" : [ "OPPOSITE_SIDE" ]
-			},
+			{"type": "COMBAT_EVENT_TRIGGER", "subtype": "enchanted", "val": 1, "addInfo": {"spell": "new-monsters-pack.kurek-creatures.new-content-for-neutral.wasps:spell.waspswarmability", "massive": true}, "propagator": "BATTLE_WIDE", "propagationUpdater": "BONUS_OWNER_UPDATER", "limiters": ["OPPOSITE_SIDE"]},
 			"protectionDuration" : { "type" : "CREATURE_ENCHANT_POWER", "val" : 3 },
 			"poisonImmunity" : { "type" : "SPELL_IMMUNITY", "subtype" : "spell.poison" },
 			"acidImmunity" : { "type" : "SPELL_IMMUNITY", "subtype" : "spell.acidBreathDamage" }

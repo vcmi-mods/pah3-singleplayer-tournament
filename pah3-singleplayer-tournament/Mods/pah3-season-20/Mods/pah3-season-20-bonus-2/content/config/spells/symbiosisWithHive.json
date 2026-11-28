@@ -63,22 +63,10 @@
 						"limiters" :
 						[
 							"anyOf",
-							{
-								"type":"CREATURE_TYPE_LIMITER",
-								"parameters": [ "new-monsters-pack.kurek-creatures.new-content-for-neutral.wasps:creature.waspdrone", true ]
-							},
-							{
-								"type":"CREATURE_TYPE_LIMITER",
-								"parameters": [ "new-monsters-pack.kurek-creatures.new-content-for-neutral.wasps:creature.waspworker", true ]
-							},
-							{
-								"type":"CREATURE_TYPE_LIMITER",
-								"parameters": [ "new-monsters-pack.kurek-creatures.new-content-for-neutral.wasps:creature.waspsentry", true ]
-							},
-							{
-								"type":"CREATURE_TYPE_LIMITER",
-								"parameters": [ "new-monsters-pack.kurek-creatures.new-content-for-neutral.wasps:creature.waspwarrior", true ]
-							}
+							{"type": "CREATURE_TYPE_LIMITER", "creature": "new-monsters-pack.kurek-creatures.new-content-for-neutral.wasps:creature.waspdrone", "includeUpgrades": true},
+							{"type": "CREATURE_TYPE_LIMITER", "creature": "new-monsters-pack.kurek-creatures.new-content-for-neutral.wasps:creature.waspworker", "includeUpgrades": true},
+							{"type": "CREATURE_TYPE_LIMITER", "creature": "new-monsters-pack.kurek-creatures.new-content-for-neutral.wasps:creature.waspsentry", "includeUpgrades": true},
+							{"type": "CREATURE_TYPE_LIMITER", "creature": "new-monsters-pack.kurek-creatures.new-content-for-neutral.wasps:creature.waspwarrior", "includeUpgrades": true}
 						]
 					}
 				},
