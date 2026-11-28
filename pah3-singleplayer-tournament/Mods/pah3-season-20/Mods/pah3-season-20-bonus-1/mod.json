@@ -5,34 +5,42 @@
 	"contact" : "Warzyw647 on heroes-themed Discords",
 	"version" : "20.7",
 	"modType" : "Other",
-	"creatures" :
-	[
+	"creatures" : [
 		"config/creatures/banSoDCreatures.json",
 		"config/creatures/banHotACreatures.json"
 	],
-	"artifacts" :
-	[
+	"artifacts" : [
 		"config/artifacts/grailComponents.json"
 	],
-	"settings" :
-	{
-		"towns" :
-		{
+	"settings" : {
+		"towns" : {
 			"buildingsPerTurnCap" : 2
 		},
-		"combat" :
-		{
-			"goodMoraleDice" : [ 1000000, 1000000, 1 ],
-			"badMoraleDice" : [ 1000000, 1000000, 2 ],
-			"goodLuckDice" : [ 1000000, 1000000, 1 ],
-			"badLuckDice" : [ 1000000, 1000000, 2 ]
+		"combat" : {
+			"goodMoraleDice" : [
+				1000000,
+				1000000,
+				1
+			],
+			"badMoraleDice" : [
+				1000000,
+				1000000,
+				2
+			],
+			"goodLuckDice" : [
+				1000000,
+				1000000,
+				1
+			],
+			"badLuckDice" : [
+				1000000,
+				1000000,
+				2
+			]
 		},
-		"bonuses" :
-		{
-			"perHero" :
-			{
-				"experienceGain" :
-				{
+		"bonuses" : {
+			"perHero" : {
+				"experienceGain" : {
 					"type" : "HERO_EXPERIENCE_GAIN_PERCENT",
 					"val" : 300,
 					"valueType" : "BASE_NUMBER"
@@ -40,8 +48,7 @@
 			}
 		}
 	},
-	"depends" :
-	[
+	"depends" : [
 		"tides-of-war",
 		"combine-grail",
 		"hota",
@@ -149,12 +156,10 @@
 		"tides-of-war.spells",
 		"tides-of-war.transformationaltar"
 	],
-	"softDepends" :
-	[
+	"softDepends" : [
 		"zefix"
 	],
-	"conflicts" :
-	[
+	"conflicts" : [
 		"pah3-singleplayer-tournament.pah3-season-20.pah3-season-20-map-01",
 		"pah3-singleplayer-tournament.pah3-season-20.pah3-season-20-map-02",
 		"pah3-singleplayer-tournament.pah3-season-20.pah3-season-20-map-03",
@@ -175,13 +180,15 @@
 		"new-summon-spells.summonasylumcreatures",
 		"ruins-town.legacy"
 	],
-	"changelog" :
-	{
-		"20.6" : [ "Added bonus map 1 submod" ],
-		"20.7" : [ "Disabled by default after Bonus Round 2 start" ]
+	"changelog" : {
+		"20.6" : [
+			"Added bonus map 1 submod"
+		],
+		"20.7" : [
+			"Disabled by default after Bonus Round 2 start"
+		]
 	},
-	"compatibility" :
-	{
+	"compatibility" : {
 		"min" : "1.6.7"
 	},
 	"keepDisabled" : true

@@ -1,65 +1,91 @@
 {
-	"core:quicksand" :
-	{
+	"core:quicksand" : {
 		"level" : 5,
-		"levels" :
-		{
-			"base" :
-			{
+		"levels" : {
+			"base" : {
 				"cost" : 30,
-				"battleEffects" : { "obstacle" : { "patchCount" : 200 } }
+				"battleEffects" : {
+					"obstacle" : {
+						"patchCount" : 200
+					}
+				}
 			},
-			"none" :
-			{
+			"none" : {
 				"cost" : 30,
-				"battleEffects" : { "obstacle" : { "patchCount" : 200 } }
+				"battleEffects" : {
+					"obstacle" : {
+						"patchCount" : 200
+					}
+				}
 			},
-			"basic" :
-			{
+			"basic" : {
 				"cost" : 25,
-				"battleEffects" : { "obstacle" : { "patchCount" : 200 } }
+				"battleEffects" : {
+					"obstacle" : {
+						"patchCount" : 200
+					}
+				}
 			},
-			"advanced" :
-			{
+			"advanced" : {
 				"cost" : 25,
-				"battleEffects" : { "obstacle" : { "patchCount" : 200 } }
+				"battleEffects" : {
+					"obstacle" : {
+						"patchCount" : 200
+					}
+				}
 			},
-			"expert" :
-			{
+			"expert" : {
 				"cost" : 25,
-				"battleEffects" : { "obstacle" : { "patchCount" : 200 } }
+				"battleEffects" : {
+					"obstacle" : {
+						"patchCount" : 200
+					}
+				}
 			}
 		}
 	},
-	"core:landMine" :
-	{
+	"core:landMine" : {
 		"level" : 5,
-		"levels" :
-		{
-			"base" :
-			{
+		"levels" : {
+			"base" : {
 				"cost" : 30,
-				"battleEffects" : { "obstacle" : { "patchCount" : 200 } }
+				"battleEffects" : {
+					"obstacle" : {
+						"patchCount" : 200
+					}
+				}
 			},
-			"none" :
-			{
+			"none" : {
 				"cost" : 30,
-				"battleEffects" : { "obstacle" : { "patchCount" : 200 } }
+				"battleEffects" : {
+					"obstacle" : {
+						"patchCount" : 200
+					}
+				}
 			},
-			"basic" :
-			{
+			"basic" : {
 				"cost" : 25,
-				"battleEffects" : { "obstacle" : { "patchCount" : 200 } }
+				"battleEffects" : {
+					"obstacle" : {
+						"patchCount" : 200
+					}
+				}
 			},
-			"advanced" :
-			{
+			"advanced" : {
 				"cost" : 25,
-				"battleEffects" : { "obstacle" : { "patchCount" : 200 } }
+				"battleEffects" : {
+					"obstacle" : {
+						"patchCount" : 200
+					}
+				}
 			},
-			"expert" :
-			{
+			"expert" : {
 				"cost" : 25,
-				"battleEffects" : { "obstacle" : { "patchCount" : 200 } }
+				"battleEffects" : {
+					"obstacle" : {
+						"patchCount" : 200
+					}
+				}
 			}
 		}
 	}

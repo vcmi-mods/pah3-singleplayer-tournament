@@ -1,22 +1,17 @@
 {
-	"combine-grail:cgEtherElementalsAviary" :
-	{
+	"combine-grail:cgEtherElementalsAviary" : {
 		"class" : "TREASURE"
 	},
-	"combine-grail:cgMagnusCoffer" :
-	{
+	"combine-grail:cgMagnusCoffer" : {
 		"class" : "TREASURE"
 	},
-	"combine-grail:cgPatronOfVenomousFire" :
-	{
+	"combine-grail:cgPatronOfVenomousFire" : {
 		"class" : "TREASURE"
 	},
-	"combine-grail:cgSirensStar" :
-	{
+	"combine-grail:cgSirensStar" : {
 		"class" : "TREASURE"
 	},
-	"combine-grail:cgMagicSweaterSutra" :
-	{
+	"combine-grail:cgMagicSweaterSutra" : {
 		"class" : "TREASURE"
 	}
 }

@@ -1,19 +1,16 @@
 {
-	"core:planeswalker" :
-	{
-		"lowLevelChance" :
-		{
-			"attack"     : 0,
-			"defence"    : 0,
+	"core:planeswalker" : {
+		"lowLevelChance" : {
+			"attack" : 0,
+			"defence" : 0,
 			"spellpower" : 100,
-			"knowledge"  : 0
+			"knowledge" : 0
 		},
-		"highLevelChance" :
-		{
-			"attack"     : 0,
-			"defence"    : 0,
+		"highLevelChance" : {
+			"attack" : 0,
+			"defence" : 0,
 			"spellpower" : 100,
-			"knowledge"  : 0
+			"knowledge" : 0
 		}
 	}
 }

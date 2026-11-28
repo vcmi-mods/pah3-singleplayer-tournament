@@ -1,582 +1,437 @@
 {
-	"core:pikeman" :
-	{
+	"core:pikeman" : {
 		"excludeFromRandomization" : true
 	},
-	"core:halberdier" :
-	{
+	"core:halberdier" : {
 		"excludeFromRandomization" : true
 	},
-	"core:archer" :
-	{
+	"core:archer" : {
 		"excludeFromRandomization" : true
 	},
-	"core:marksman" :
-	{
+	"core:marksman" : {
 		"excludeFromRandomization" : true
 	},
-	"core:griffin" :
-	{
+	"core:griffin" : {
 		"excludeFromRandomization" : true
 	},
-	"core:royalGriffin" :
-	{
+	"core:royalGriffin" : {
 		"excludeFromRandomization" : true
 	},
-	"core:swordsman" :
-	{
+	"core:swordsman" : {
 		"excludeFromRandomization" : true
 	},
-	"core:crusader" :
-	{
+	"core:crusader" : {
 		"excludeFromRandomization" : true
 	},
-	"core:monk" :
-	{
+	"core:monk" : {
 		"excludeFromRandomization" : true
 	},
-	"core:zealot" :
-	{
+	"core:zealot" : {
 		"excludeFromRandomization" : true
 	},
-	"core:cavalier" :
-	{
+	"core:cavalier" : {
 		"excludeFromRandomization" : true
 	},
-	"core:champion" :
-	{
+	"core:champion" : {
 		"excludeFromRandomization" : true
 	},
-	"core:angel" :
-	{
+	"core:angel" : {
 		"excludeFromRandomization" : true
 	},
-	"core:archangel" :
-	{
+	"core:archangel" : {
 		"excludeFromRandomization" : true
 	},
-	"core:pixie" :
-	{
+	"core:pixie" : {
 		"excludeFromRandomization" : true
 	},
-	"core:sprite" :
-	{
+	"core:sprite" : {
 		"excludeFromRandomization" : true
 	},
-	"core:airElemental" :
-	{
+	"core:airElemental" : {
 		"excludeFromRandomization" : true
 	},
-	"core:stormElemental" :
-	{
+	"core:stormElemental" : {
 		"excludeFromRandomization" : true
 	},
-	"core:waterElemental" :
-	{
+	"core:waterElemental" : {
 		"excludeFromRandomization" : true
 	},
-	"core:iceElemental" :
-	{
+	"core:iceElemental" : {
 		"excludeFromRandomization" : true
 	},
-	"core:fireElemental" :
-	{
+	"core:fireElemental" : {
 		"excludeFromRandomization" : true
 	},
-	"core:energyElemental" :
-	{
+	"core:energyElemental" : {
 		"excludeFromRandomization" : true
 	},
-	"core:earthElemental" :
-	{
+	"core:earthElemental" : {
 		"excludeFromRandomization" : true
 	},
-	"core:magmaElemental" :
-	{
+	"core:magmaElemental" : {
 		"excludeFromRandomization" : true
 	},
-	"core:psychicElemental" :
-	{
+	"core:psychicElemental" : {
 		"excludeFromRandomization" : true
 	},
-	"core:magicElemental" :
-	{
+	"core:magicElemental" : {
 		"excludeFromRandomization" : true
 	},
-	"core:firebird" :
-	{
+	"core:firebird" : {
 		"excludeFromRandomization" : true
 	},
-	"core:phoenix" :
-	{
+	"core:phoenix" : {
 		"excludeFromRandomization" : true
 	},
-	"core:troglodyte" :
-	{
+	"core:troglodyte" : {
 		"excludeFromRandomization" : true
 	},
-	"core:infernalTroglodyte" :
-	{
+	"core:infernalTroglodyte" : {
 		"excludeFromRandomization" : true
 	},
-	"core:harpy" :
-	{
+	"core:harpy" : {
 		"excludeFromRandomization" : true
 	},
-	"core:harpyHag" :
-	{
+	"core:harpyHag" : {
 		"excludeFromRandomization" : true
 	},
-	"core:beholder" :
-	{
+	"core:beholder" : {
 		"excludeFromRandomization" : true
 	},
-	"core:evilEye" :
-	{
+	"core:evilEye" : {
 		"excludeFromRandomization" : true
 	},
-	"core:medusa" :
-	{
+	"core:medusa" : {
 		"excludeFromRandomization" : true
 	},
-	"core:medusaQueen" :
-	{
+	"core:medusaQueen" : {
 		"excludeFromRandomization" : true
 	},
-	"core:minotaur" :
-	{
+	"core:minotaur" : {
 		"excludeFromRandomization" : true
 	},
-	"core:minotaurKing" :
-	{
+	"core:minotaurKing" : {
 		"excludeFromRandomization" : true
 	},
-	"core:manticore" :
-	{
+	"core:manticore" : {
 		"excludeFromRandomization" : true
 	},
-	"core:scorpicore" :
-	{
+	"core:scorpicore" : {
 		"excludeFromRandomization" : true
 	},
-	"core:redDragon" :
-	{
+	"core:redDragon" : {
 		"excludeFromRandomization" : true
 	},
-	"core:blackDragon" :
-	{
+	"core:blackDragon" : {
 		"excludeFromRandomization" : true
 	},
-	"core:gnoll" :
-	{
+	"core:gnoll" : {
 		"excludeFromRandomization" : true
 	},
-	"core:gnollMarauder" :
-	{
+	"core:gnollMarauder" : {
 		"excludeFromRandomization" : true
 	},
-	"core:lizardman" :
-	{
+	"core:lizardman" : {
 		"excludeFromRandomization" : true
 	},
-	"core:lizardWarrior" :
-	{
+	"core:lizardWarrior" : {
 		"excludeFromRandomization" : true
 	},
-	"core:serpentFly" :
-	{
+	"core:serpentFly" : {
 		"excludeFromRandomization" : true
 	},
-	"core:fireDragonFly" :
-	{
+	"core:fireDragonFly" : {
 		"excludeFromRandomization" : true
 	},
-	"core:basilisk" :
-	{
+	"core:basilisk" : {
 		"excludeFromRandomization" : true
 	},
-	"core:greaterBasilisk" :
-	{
+	"core:greaterBasilisk" : {
 		"excludeFromRandomization" : true
 	},
-	"core:gorgon" :
-	{
+	"core:gorgon" : {
 		"excludeFromRandomization" : true
 	},
-	"core:mightyGorgon" :
-	{
+	"core:mightyGorgon" : {
 		"excludeFromRandomization" : true
 	},
-	"core:wyvern" :
-	{
+	"core:wyvern" : {
 		"excludeFromRandomization" : true
 	},
-	"core:wyvernMonarch" :
-	{
+	"core:wyvernMonarch" : {
 		"excludeFromRandomization" : true
 	},
-	"core:hydra" :
-	{
+	"core:hydra" : {
 		"excludeFromRandomization" : true
 	},
-	"core:chaosHydra" :
-	{
+	"core:chaosHydra" : {
 		"excludeFromRandomization" : true
 	},
-	"core:imp" :
-	{
+	"core:imp" : {
 		"excludeFromRandomization" : true
 	},
-	"core:familiar" :
-	{
+	"core:familiar" : {
 		"excludeFromRandomization" : true
 	},
-	"core:gog" :
-	{
+	"core:gog" : {
 		"excludeFromRandomization" : true
 	},
-	"core:magog" :
-	{
+	"core:magog" : {
 		"excludeFromRandomization" : true
 	},
-	"core:hellHound" :
-	{
+	"core:hellHound" : {
 		"excludeFromRandomization" : true
 	},
-	"core:cerberus" :
-	{
+	"core:cerberus" : {
 		"excludeFromRandomization" : true
 	},
-	"core:demon" :
-	{
+	"core:demon" : {
 		"excludeFromRandomization" : true
 	},
-	"core:hornedDemon" :
-	{
+	"core:hornedDemon" : {
 		"excludeFromRandomization" : true
 	},
-	"core:pitFiend" :
-	{
+	"core:pitFiend" : {
 		"excludeFromRandomization" : true
 	},
-	"core:pitLord" :
-	{
+	"core:pitLord" : {
 		"excludeFromRandomization" : true
 	},
-	"core:efreet" :
-	{
+	"core:efreet" : {
 		"excludeFromRandomization" : true
 	},
-	"core:efreetSultan" :
-	{
+	"core:efreetSultan" : {
 		"excludeFromRandomization" : true
 	},
-	"core:devil" :
-	{
+	"core:devil" : {
 		"excludeFromRandomization" : true
 	},
-	"core:archDevil" :
-	{
+	"core:archDevil" : {
 		"excludeFromRandomization" : true
 	},
-	"core:skeleton" :
-	{
+	"core:skeleton" : {
 		"excludeFromRandomization" : true
 	},
-	"core:skeletonWarrior" :
-	{
+	"core:skeletonWarrior" : {
 		"excludeFromRandomization" : true
 	},
-	"core:walkingDead" :
-	{
+	"core:walkingDead" : {
 		"excludeFromRandomization" : true
 	},
-	"core:zombieLord" :
-	{
+	"core:zombieLord" : {
 		"excludeFromRandomization" : true
 	},
-	"core:wight" :
-	{
+	"core:wight" : {
 		"excludeFromRandomization" : true
 	},
-	"core:wraith" :
-	{
+	"core:wraith" : {
 		"excludeFromRandomization" : true
 	},
-	"core:vampire" :
-	{
+	"core:vampire" : {
 		"excludeFromRandomization" : true
 	},
-	"core:vampireLord" :
-	{
+	"core:vampireLord" : {
 		"excludeFromRandomization" : true
 	},
-	"core:lich" :
-	{
+	"core:lich" : {
 		"excludeFromRandomization" : true
 	},
-	"core:powerLich" :
-	{
+	"core:powerLich" : {
 		"excludeFromRandomization" : true
 	},
-	"core:blackKnight" :
-	{
+	"core:blackKnight" : {
 		"excludeFromRandomization" : true
 	},
-	"core:dreadKnight" :
-	{
+	"core:dreadKnight" : {
 		"excludeFromRandomization" : true
 	},
-	"core:boneDragon" :
-	{
+	"core:boneDragon" : {
 		"excludeFromRandomization" : true
 	},
-	"core:ghostDragon" :
-	{
+	"core:ghostDragon" : {
 		"excludeFromRandomization" : true
 	},
-	"core:goldGolem" :
-	{
+	"core:goldGolem" : {
 		"excludeFromRandomization" : true
 	},
-	"core:diamondGolem" :
-	{
+	"core:diamondGolem" : {
 		"excludeFromRandomization" : true
 	},
-	"core:azureDragon" :
-	{
+	"core:azureDragon" : {
 		"excludeFromRandomization" : true
 	},
-	"core:crystalDragon" :
-	{
+	"core:crystalDragon" : {
 		"excludeFromRandomization" : true
 	},
-	"core:fairieDragon" :
-	{
+	"core:fairieDragon" : {
 		"excludeFromRandomization" : true
 	},
-	"core:rustDragon" :
-	{
+	"core:rustDragon" : {
 		"excludeFromRandomization" : true
 	},
-	"core:enchanter" :
-	{
+	"core:enchanter" : {
 		"excludeFromRandomization" : true
 	},
-	"core:sharpshooter" :
-	{
+	"core:sharpshooter" : {
 		"excludeFromRandomization" : true
 	},
-	"core:halfling" :
-	{
+	"core:halfling" : {
 		"excludeFromRandomization" : true
 	},
-	"core:peasant" :
-	{
+	"core:peasant" : {
 		"excludeFromRandomization" : true
 	},
-	"core:boar" :
-	{
+	"core:boar" : {
 		"excludeFromRandomization" : true
 	},
-	"core:mummy" :
-	{
+	"core:mummy" : {
 		"excludeFromRandomization" : true
 	},
-	"core:nomad" :
-	{
+	"core:nomad" : {
 		"excludeFromRandomization" : true
 	},
-	"core:rogue" :
-	{
+	"core:rogue" : {
 		"excludeFromRandomization" : true
 	},
-	"core:troll" :
-	{
+	"core:troll" : {
 		"excludeFromRandomization" : true
 	},
-	"core:centaur" :
-	{
+	"core:centaur" : {
 		"excludeFromRandomization" : true
 	},
-	"core:centaurCaptain" :
-	{
+	"core:centaurCaptain" : {
 		"excludeFromRandomization" : true
 	},
-	"core:dwarf" :
-	{
+	"core:dwarf" : {
 		"excludeFromRandomization" : true
 	},
-	"core:battleDwarf" :
-	{
+	"core:battleDwarf" : {
 		"excludeFromRandomization" : true
 	},
-	"core:woodElf" :
-	{
+	"core:woodElf" : {
 		"excludeFromRandomization" : true
 	},
-	"core:grandElf" :
-	{
+	"core:grandElf" : {
 		"excludeFromRandomization" : true
 	},
-	"core:pegasus" :
-	{
+	"core:pegasus" : {
 		"excludeFromRandomization" : true
 	},
-	"core:silverPegasus" :
-	{
+	"core:silverPegasus" : {
 		"excludeFromRandomization" : true
 	},
-	"core:dendroidGuard" :
-	{
+	"core:dendroidGuard" : {
 		"excludeFromRandomization" : true
 	},
-	"core:dendroidSoldier" :
-	{
+	"core:dendroidSoldier" : {
 		"excludeFromRandomization" : true
 	},
-	"core:unicorn" :
-	{
+	"core:unicorn" : {
 		"excludeFromRandomization" : true
 	},
-	"core:warUnicorn" :
-	{
+	"core:warUnicorn" : {
 		"excludeFromRandomization" : true
 	},
-	"core:greenDragon" :
-	{
+	"core:greenDragon" : {
 		"excludeFromRandomization" : true
 	},
-	"core:goldDragon" :
-	{
+	"core:goldDragon" : {
 		"excludeFromRandomization" : true
 	},
-	"core:goblin" :
-	{
+	"core:goblin" : {
 		"excludeFromRandomization" : true
 	},
-	"core:hobgoblin" :
-	{
+	"core:hobgoblin" : {
 		"excludeFromRandomization" : true
 	},
-	"core:goblinWolfRider" :
-	{
+	"core:goblinWolfRider" : {
 		"excludeFromRandomization" : true
 	},
-	"core:hobgoblinWolfRider" :
-	{
+	"core:hobgoblinWolfRider" : {
 		"excludeFromRandomization" : true
 	},
-	"core:orc" :
-	{
+	"core:orc" : {
 		"excludeFromRandomization" : true
 	},
-	"core:orcChieftain" :
-	{
+	"core:orcChieftain" : {
 		"excludeFromRandomization" : true
 	},
-	"core:ogre" :
-	{
+	"core:ogre" : {
 		"excludeFromRandomization" : true
 	},
-	"core:ogreMage" :
-	{
+	"core:ogreMage" : {
 		"excludeFromRandomization" : true
 	},
-	"core:roc" :
-	{
+	"core:roc" : {
 		"excludeFromRandomization" : true
 	},
-	"core:thunderbird" :
-	{
+	"core:thunderbird" : {
 		"excludeFromRandomization" : true
 	},
-	"core:cyclop" :
-	{
+	"core:cyclop" : {
 		"excludeFromRandomization" : true
 	},
-	"core:cyclopKing" :
-	{
+	"core:cyclopKing" : {
 		"excludeFromRandomization" : true
 	},
-	"core:behemoth" :
-	{
+	"core:behemoth" : {
 		"excludeFromRandomization" : true
 	},
-	"core:ancientBehemoth" :
-	{
+	"core:ancientBehemoth" : {
 		"excludeFromRandomization" : true
 	},
-	"core:gremlin" :
-	{
+	"core:gremlin" : {
 		"excludeFromRandomization" : true
 	},
-	"core:masterGremlin" :
-	{
+	"core:masterGremlin" : {
 		"excludeFromRandomization" : true
 	},
-	"core:stoneGargoyle" :
-	{
+	"core:stoneGargoyle" : {
 		"excludeFromRandomization" : true
 	},
-	"core:obsidianGargoyle" :
-	{
+	"core:obsidianGargoyle" : {
 		"excludeFromRandomization" : true
 	},
-	"core:ironGolem" :
-	{
+	"core:ironGolem" : {
 		"excludeFromRandomization" : true
 	},
-	"core:stoneGolem" :
-	{
+	"core:stoneGolem" : {
 		"excludeFromRandomization" : true
 	},
-	"core:mage" :
-	{
+	"core:mage" : {
 		"excludeFromRandomization" : true
 	},
-	"core:archMage" :
-	{
+	"core:archMage" : {
 		"excludeFromRandomization" : true
 	},
-	"core:genie" :
-	{
+	"core:genie" : {
 		"excludeFromRandomization" : true
 	},
-	"core:masterGenie" :
-	{
+	"core:masterGenie" : {
 		"excludeFromRandomization" : true
 	},
-	"core:naga" :
-	{
+	"core:naga" : {
 		"excludeFromRandomization" : true
 	},
-	"core:nagaQueen" :
-	{
+	"core:nagaQueen" : {
 		"excludeFromRandomization" : true
 	},
-	"core:giant" :
-	{
+	"core:giant" : {
 		"excludeFromRandomization" : true
 	},
-	"core:titan" :
-	{
+	"core:titan" : {
 		"excludeFromRandomization" : true
 	},
-	"core:ammoCart" :
-	{
+	"core:ammoCart" : {
 		"excludeFromRandomization" : false
 	},
-	"core:firstAidTent" :
-	{
+	"core:firstAidTent" : {
 		"excludeFromRandomization" : false
 	},
-	"core:ballista" :
-	{
+	"core:ballista" : {
 		"excludeFromRandomization" : false
 	},
-	"core:arrowTower" :
-	{
+	"core:arrowTower" : {
 		"excludeFromRandomization" : false
 	}
 }

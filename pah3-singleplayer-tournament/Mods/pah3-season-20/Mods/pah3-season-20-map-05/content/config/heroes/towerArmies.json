@@ -1,8 +1,6 @@
 {
-	"core:piquedram":
-	{
-		"army" :
-		[
+	"core:piquedram" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -25,10 +23,8 @@
 			}
 		]
 	},
-	"core:josephine":
-	{
-		"army" :
-		[
+	"core:josephine" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -51,10 +47,8 @@
 			}
 		]
 	},
-	"core:dracon":
-	{
-		"army" :
-		[
+	"core:dracon" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -77,10 +71,8 @@
 			}
 		]
 	},
-	"core:torosar":
-	{
-		"army" :
-		[
+	"core:torosar" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -103,10 +95,8 @@
 			}
 		]
 	},
-	"core:thane":
-	{
-		"army" :
-		[
+	"core:thane" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -129,10 +119,8 @@
 			}
 		]
 	},
-	"core:neela":
-	{
-		"army" :
-		[
+	"core:neela" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -155,10 +143,8 @@
 			}
 		]
 	},
-	"core:fafner":
-	{
-		"army" :
-		[
+	"core:fafner" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -181,10 +167,8 @@
 			}
 		]
 	},
-	"core:rissa":
-	{
-		"army" :
-		[
+	"core:rissa" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -207,10 +191,8 @@
 			}
 		]
 	},
-	"core:iona":
-	{
-		"army" :
-		[
+	"core:iona" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -233,10 +215,8 @@
 			}
 		]
 	},
-	"core:astral":
-	{
-		"army" :
-		[
+	"core:astral" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -259,10 +239,8 @@
 			}
 		]
 	},
-	"core:halon":
-	{
-		"army" :
-		[
+	"core:halon" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -285,10 +263,8 @@
 			}
 		]
 	},
-	"core:serena":
-	{
-		"army" :
-		[
+	"core:serena" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -311,10 +287,8 @@
 			}
 		]
 	},
-	"core:daremyth":
-	{
-		"army" :
-		[
+	"core:daremyth" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -337,10 +311,8 @@
 			}
 		]
 	},
-	"core:theodorus":
-	{
-		"army" :
-		[
+	"core:theodorus" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -363,10 +335,8 @@
 			}
 		]
 	},
-	"core:solmyr":
-	{
-		"army" :
-		[
+	"core:solmyr" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -389,10 +359,8 @@
 			}
 		]
 	},
-	"core:cyra":
-	{
-		"army" :
-		[
+	"core:cyra" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -415,10 +383,8 @@
 			}
 		]
 	},
-	"core:aine":
-	{
-		"army" :
-		[
+	"core:aine" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,

@@ -5,8 +5,7 @@
 	"contact" : "Warzyw647 on heroes-themed Discords",
 	"version" : "20.6",
 	"modType" : "Other",
-	"heroClasses" :
-	[
+	"heroClasses" : [
 		"config/heroclasses/knight.json",
 		"config/heroclasses/cleric.json",
 		"config/heroclasses/ranger.json",
@@ -28,8 +27,7 @@
 		"config/heroclasses/philosopher.json",
 		"config/heroclasses/aristocrat.json"
 	],
-	"heroes" :
-	[
+	"heroes" : [
 		"config/heroes/castleArmies.json",
 		"config/heroes/rampartArmies.json",
 		"config/heroes/towerArmies.json",
@@ -41,60 +39,81 @@
 		"config/heroes/confluxArmies.json",
 		"config/heroes/courtyardArmies.json"
 	],
-	"creatures" :
-	[
+	"creatures" : [
 		"config/creatures/abilityChances.json",
 		"config/creatures/averageCreatureDamage.json",
 		"config/creatures/slowPeasant.json"
 	],
-	"skills" :
-	[
+	"skills" : [
 		"config/skills/nonRandomSkills.json"
 	],
-	"spells" :
-	[
+	"spells" : [
 		"config/spells/spellTriggerChances.json",
 		"config/spells/catapultHitChance.json",
 		"config/spells/obstacleSpells.json"
 	],
-	"settings" :
-	{
-		"heroes":
-		{
-			"startingStackChances": [ 100, 100, 100, 100 ],
-			"movementPointsLand" : [ 0, 0, 0, 1500, 1560, 1630, 1700, 1760, 1830, 1900, 1960, 2000 ]
+	"settings" : {
+		"heroes" : {
+			"startingStackChances" : [
+				100,
+				100,
+				100,
+				100
+			],
+			"movementPointsLand" : [
+				0,
+				0,
+				0,
+				1500,
+				1560,
+				1630,
+				1700,
+				1760,
+				1830,
+				1900,
+				1960,
+				2000
+			]
 		},
-		"combat" :
-		{
-			"goodMoraleDice" : [ 1 ],
-			"badMoraleDice" : [ 1 ],
-			"goodLuckDice" : [ 1 ],
-			"badLuckDice" : [ 1 ]
+		"combat" : {
+			"goodMoraleDice" : [
+				1
+			],
+			"badMoraleDice" : [
+				1
+			],
+			"goodLuckDice" : [
+				1
+			],
+			"badLuckDice" : [
+				1
+			]
 		}
 	},
-	"depends" :
-	[
+	"depends" : [
 		"courtyard"
 	],
-	"softDepends" :
-	[
+	"softDepends" : [
 		"zefix"
 	],
-	"conflicts" :
-	[
+	"conflicts" : [
 		"pah3-singleplayer-tournament.pah3-season-20.pah3-season-20-map-01",
 		"pah3-singleplayer-tournament.pah3-season-20.pah3-season-20-map-02",
 		"pah3-singleplayer-tournament.pah3-season-20.pah3-season-20-map-03",
 		"pah3-singleplayer-tournament.pah3-season-20.pah3-season-20-map-04"
 	],
-	"changelog" :
-	{
-		"20.0" : [ "initial mod structure for new season" ],
-		"20.5" : [ "Added starting saves" ],
-		"20.6" : [ "Disabled by default after Bonus Round 1 start" ]
+	"changelog" : {
+		"20.0" : [
+			"initial mod structure for new season"
+		],
+		"20.5" : [
+			"Added starting saves"
+		],
+		"20.6" : [
+			"Disabled by default after Bonus Round 1 start"
+		]
 	},
-	"compatibility" :
-	{
+	"compatibility" : {
 		"min" : "1.6.7"
 	},
 	"keepDisabled" : true

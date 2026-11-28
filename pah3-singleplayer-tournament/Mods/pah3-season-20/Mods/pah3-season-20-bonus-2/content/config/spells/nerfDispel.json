@@ -1,9 +1,9 @@
 {
-	"core:dispel" :
-	{
-		"levels" :
-		{
-			"expert" : { "range" : "0-1" }
+	"core:dispel" : {
+		"levels" : {
+			"expert" : {
+				"range" : "0-1"
+			}
 		}
 	}
 }

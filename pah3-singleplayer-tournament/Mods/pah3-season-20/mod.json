@@ -5,23 +5,36 @@
 	"contact" : "Warzyw647 on heroes-themed Discords",
 	"version" : "20.7",
 	"modType" : "Other",
-	"conflicts" :
-	[
+	"conflicts" : [
 		"pah3-singleplayer-tournament.pah3-season-09"
 	],
-	"changelog" :
-	{
-		"20.0" : [ "initial mod structure for new season" ],
-		"20.1" : [ "Map 1 of season 20" ],
-		"20.2" : [ "Map 2 of season 20" ],
-		"20.3" : [ "Map 3 of season 20" ],
-		"20.4" : [ "Map 4 of season 20" ],
-		"20.5" : [ "Map 5 of season 20" ],
-		"20.6" : [ "Bonus 1 of season 20" ],
-		"20.7" : [ "Bonus 2 of season 20" ]
+	"changelog" : {
+		"20.0" : [
+			"initial mod structure for new season"
+		],
+		"20.1" : [
+			"Map 1 of season 20"
+		],
+		"20.2" : [
+			"Map 2 of season 20"
+		],
+		"20.3" : [
+			"Map 3 of season 20"
+		],
+		"20.4" : [
+			"Map 4 of season 20"
+		],
+		"20.5" : [
+			"Map 5 of season 20"
+		],
+		"20.6" : [
+			"Bonus 1 of season 20"
+		],
+		"20.7" : [
+			"Bonus 2 of season 20"
+		]
 	},
-	"compatibility" :
-	{
+	"compatibility" : {
 		"min" : "1.6.7"
 	},
 	"keepDisabled" : false

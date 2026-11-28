@@ -1,8 +1,6 @@
 {
-	"core:lorelei":
-	{
-		"army" :
-		[
+	"core:lorelei" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -25,10 +23,8 @@
 			}
 		]
 	},
-	"core:ajit":
-	{
-		"army" :
-		[
+	"core:ajit" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -51,10 +47,8 @@
 			}
 		]
 	},
-	"core:shakti":
-	{
-		"army" :
-		[
+	"core:shakti" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -77,10 +71,8 @@
 			}
 		]
 	},
-	"core:arlach":
-	{
-		"army" :
-		[
+	"core:arlach" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -103,10 +95,8 @@
 			}
 		]
 	},
-	"core:dace":
-	{
-		"army" :
-		[
+	"core:dace" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -129,10 +119,8 @@
 			}
 		]
 	},
-	"core:damacon":
-	{
-		"army" :
-		[
+	"core:damacon" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -155,10 +143,8 @@
 			}
 		]
 	},
-	"core:gunnar":
-	{
-		"army" :
-		[
+	"core:gunnar" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -181,10 +167,8 @@
 			}
 		]
 	},
-	"core:synca":
-	{
-		"army" :
-		[
+	"core:synca" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -207,10 +191,8 @@
 			}
 		]
 	},
-	"core:mutare":
-	{
-		"army" :
-		[
+	"core:mutare" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -233,10 +215,8 @@
 			}
 		]
 	},
-	"core:mutareDrake":
-	{
-		"army" :
-		[
+	"core:mutareDrake" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -259,10 +239,8 @@
 			}
 		]
 	},
-	"core:alamar":
-	{
-		"army" :
-		[
+	"core:alamar" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -285,10 +263,8 @@
 			}
 		]
 	},
-	"core:jaegar":
-	{
-		"army" :
-		[
+	"core:jaegar" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -311,10 +287,8 @@
 			}
 		]
 	},
-	"core:malekith":
-	{
-		"army" :
-		[
+	"core:malekith" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -337,10 +311,8 @@
 			}
 		]
 	},
-	"core:jeddite":
-	{
-		"army" :
-		[
+	"core:jeddite" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -363,10 +335,8 @@
 			}
 		]
 	},
-	"core:geon":
-	{
-		"army" :
-		[
+	"core:geon" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -389,10 +359,8 @@
 			}
 		]
 	},
-	"core:deemer":
-	{
-		"army" :
-		[
+	"core:deemer" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -415,10 +383,8 @@
 			}
 		]
 	},
-	"core:sephinroth":
-	{
-		"army" :
-		[
+	"core:sephinroth" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -441,10 +407,8 @@
 			}
 		]
 	},
-	"core:darkstorn":
-	{
-		"army" :
-		[
+	"core:darkstorn" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,

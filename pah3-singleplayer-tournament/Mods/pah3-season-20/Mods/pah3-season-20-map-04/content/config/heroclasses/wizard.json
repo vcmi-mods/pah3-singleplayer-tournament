@@ -1,19 +1,16 @@
 {
-	"core:wizard" :
-	{
-		"lowLevelChance" :
-		{
-			"attack"     : 100,
-			"defence"    : 0,
+	"core:wizard" : {
+		"lowLevelChance" : {
+			"attack" : 100,
+			"defence" : 0,
 			"spellpower" : 0,
-			"knowledge"  : 0
+			"knowledge" : 0
 		},
-		"highLevelChance" :
-		{
-			"attack"     : 100,
-			"defence"    : 0,
+		"highLevelChance" : {
+			"attack" : 100,
+			"defence" : 0,
 			"spellpower" : 0,
-			"knowledge"  : 0
+			"knowledge" : 0
 		}
 	}
 }

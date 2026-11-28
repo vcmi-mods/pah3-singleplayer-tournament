@@ -1,8 +1,6 @@
 {
-	"core:aeris":
-	{
-		"army" :
-		[
+	"core:aeris" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -25,10 +23,8 @@
 			}
 		]
 	},
-	"core:ufretin":
-	{
-		"army" :
-		[
+	"core:ufretin" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -51,10 +47,8 @@
 			}
 		]
 	},
-	"core:ivor":
-	{
-		"army" :
-		[
+	"core:ivor" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -77,36 +71,8 @@
 			}
 		]
 	},
-	"core:coronius":
-	{
-		"army" :
-		[
-			{
-				"creature" : "peasant",
-				"min" : 1,
-				"max" : 1
-			},
-			{
-				"creature" : "centaur",
-				"min" : 22,
-				"max" : 22
-			},
-			{
-				"creature" : "dwarf",
-				"min" : 6,
-				"max" : 6
-			},
-			{
-				"creature" : "woodElf",
-				"min" : 4,
-				"max" : 4
-			}
-		]
-	},
-	"core:elleshar":
-	{
-		"army" :
-		[
+	"core:coronius" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -129,10 +95,8 @@
 			}
 		]
 	},
-	"core:alagar":
-	{
-		"army" :
-		[
+	"core:elleshar" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -155,10 +119,8 @@
 			}
 		]
 	},
-	"core:jenova":
-	{
-		"army" :
-		[
+	"core:alagar" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -181,10 +143,8 @@
 			}
 		]
 	},
-	"core:clancy":
-	{
-		"army" :
-		[
+	"core:jenova" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -207,10 +167,8 @@
 			}
 		]
 	},
-	"core:kyrre":
-	{
-		"army" :
-		[
+	"core:clancy" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -233,10 +191,8 @@
 			}
 		]
 	},
-	"core:malcom":
-	{
-		"army" :
-		[
+	"core:kyrre" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -259,36 +215,8 @@
 			}
 		]
 	},
-	"core:gem":
-	{
-		"army" :
-		[
-			{
-				"creature" : "peasant",
-				"min" : 1,
-				"max" : 1
-			},
-			{
-				"creature" : "centaur",
-				"min" : 22,
-				"max" : 22
-			},
-			{
-			   "creature" : "firstAidTent",
-			   "max" : 1,
-			   "min" : 1
-		   },
-			{
-				"creature" : "woodElf",
-				"min" : 4,
-				"max" : 4
-			}
-		]
-	},
-	"core:melodia":
-	{
-		"army" :
-		[
+	"core:malcom" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -311,10 +239,32 @@
 			}
 		]
 	},
-	"core:mephala":
-	{
-		"army" :
-		[
+	"core:gem" : {
+		"army" : [
+			{
+				"creature" : "peasant",
+				"min" : 1,
+				"max" : 1
+			},
+			{
+				"creature" : "centaur",
+				"min" : 22,
+				"max" : 22
+			},
+			{
+				"creature" : "firstAidTent",
+				"max" : 1,
+				"min" : 1
+			},
+			{
+				"creature" : "woodElf",
+				"min" : 4,
+				"max" : 4
+			}
+		]
+	},
+	"core:melodia" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -337,10 +287,8 @@
 			}
 		]
 	},
-	"core:ryland":
-	{
-		"army" :
-		[
+	"core:mephala" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -363,10 +311,8 @@
 			}
 		]
 	},
-	"core:thorgrim":
-	{
-		"army" :
-		[
+	"core:ryland" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -389,10 +335,8 @@
 			}
 		]
 	},
-	"core:uland":
-	{
-		"army" :
-		[
+	"core:thorgrim" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -415,10 +359,32 @@
 			}
 		]
 	},
-	"core:gelu":
-	{
-		"army" :
-		[
+	"core:uland" : {
+		"army" : [
+			{
+				"creature" : "peasant",
+				"min" : 1,
+				"max" : 1
+			},
+			{
+				"creature" : "centaur",
+				"min" : 22,
+				"max" : 22
+			},
+			{
+				"creature" : "dwarf",
+				"min" : 6,
+				"max" : 6
+			},
+			{
+				"creature" : "woodElf",
+				"min" : 4,
+				"max" : 4
+			}
+		]
+	},
+	"core:gelu" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,

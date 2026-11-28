@@ -1,19 +1,16 @@
 {
-	"core:beastmaster" :
-	{
-		"lowLevelChance" :
-		{
-			"attack"     : 0,
-			"defence"    : 100,
+	"core:beastmaster" : {
+		"lowLevelChance" : {
+			"attack" : 0,
+			"defence" : 100,
 			"spellpower" : 0,
-			"knowledge"  : 0
+			"knowledge" : 0
 		},
-		"highLevelChance" :
-		{
-			"attack"     : 0,
-			"defence"    : 100,
+		"highLevelChance" : {
+			"attack" : 0,
+			"defence" : 100,
 			"spellpower" : 0,
-			"knowledge"  : 0
+			"knowledge" : 0
 		}
 	}
 }

@@ -1,6 +1,5 @@
 {
-	"core:peasant" :
-	{
+	"core:peasant" : {
 		"speed" : 1
 	}
 }

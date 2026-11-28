@@ -1,31 +1,25 @@
 {
-	"core:catapultShot" :
-	{
-		"levels" :
-		{
-			"base" :
-			{
+	"core:catapultShot" : {
+		"levels" : {
+			"base" : {
 				"description" : "",
 				"aiValue" : 0,
 				"power" : 1,
 				"cost" : 0,
-				"targetModifier" : { "smart" : true },
-				"battleEffects" :
-				{
-					"catapult" :
-					{
+				"targetModifier" : {
+					"smart" : true
+				},
+				"battleEffects" : {
+					"catapult" : {
 						"type" : "core:catapult"
 					}
 				},
 				"range" : "0"
 			},
-			"none" :
-			{
-				"battleEffects" :
-				{
-					"catapult" :
-					{
-						"targetsToAttack": 1,
+			"none" : {
+				"battleEffects" : {
+					"catapult" : {
+						"targetsToAttack" : 1,
 						"chanceToHitKeep" : 0,
 						"chanceToHitGate" : 0,
 						"chanceToHitTower" : 0,
@@ -35,13 +29,10 @@
 					}
 				}
 			},
-			"basic" :
-			{
-				"battleEffects" :
-				{
-					"catapult" :
-					{
-						"targetsToAttack": 1,
+			"basic" : {
+				"battleEffects" : {
+					"catapult" : {
+						"targetsToAttack" : 1,
 						"chanceToHitKeep" : 0,
 						"chanceToHitGate" : 0,
 						"chanceToHitTower" : 100,
@@ -51,13 +42,10 @@
 					}
 				}
 			},
-			"advanced" :
-			{
-				"battleEffects" :
-				{
-					"catapult" :
-					{
-						"targetsToAttack": 1,
+			"advanced" : {
+				"battleEffects" : {
+					"catapult" : {
+						"targetsToAttack" : 1,
 						"chanceToHitKeep" : 100,
 						"chanceToHitGate" : 0,
 						"chanceToHitTower" : 100,
@@ -67,13 +55,10 @@
 					}
 				}
 			},
-			"expert" :
-			{
-				"battleEffects" :
-				{
-					"catapult" :
-					{
-						"targetsToAttack": 1,
+			"expert" : {
+				"battleEffects" : {
+					"catapult" : {
+						"targetsToAttack" : 1,
 						"chanceToHitKeep" : 100,
 						"chanceToHitGate" : 100,
 						"chanceToHitTower" : 100,

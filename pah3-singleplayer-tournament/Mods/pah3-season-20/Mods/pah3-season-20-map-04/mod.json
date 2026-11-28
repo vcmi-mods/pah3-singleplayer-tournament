@@ -5,8 +5,7 @@
 	"contact" : "Warzyw647 on heroes-themed Discords",
 	"version" : "20.5",
 	"modType" : "Other",
-	"heroClasses" :
-	[
+	"heroClasses" : [
 		"config/heroclasses/knight.json",
 		"config/heroclasses/cleric.json",
 		"config/heroclasses/ranger.json",
@@ -26,54 +25,65 @@
 		"config/heroclasses/planeswalker.json",
 		"config/heroclasses/elementalist.json"
 	],
-	"creatures" :
-	[
+	"creatures" : [
 		"config/creatures/abilityChances.json",
 		"config/creatures/averageCreatureDamage.json"
 	],
-	"skills" :
-	[
+	"skills" : [
 		"config/skills/nonRandomSkills.json"
 	],
-	"spells" :
-	[
+	"spells" : [
 		"config/spells/spellTriggerChances.json",
 		"config/spells/catapultHitChance.json",
 		"config/spells/obstacleSpells.json"
 	],
-	"settings" :
-	{
-		"combat" :
-		{
-			"goodMoraleDice" : [ 1000000, 1000000, 1 ],
-			"badMoraleDice" : [ 1000000, 1000000, 1 ],
-			"goodLuckDice" : [ 1000000, 1000000, 1 ],
-			"badLuckDice" : [ 1000000, 1000000, 1 ]
+	"settings" : {
+		"combat" : {
+			"goodMoraleDice" : [
+				1000000,
+				1000000,
+				1
+			],
+			"badMoraleDice" : [
+				1000000,
+				1000000,
+				1
+			],
+			"goodLuckDice" : [
+				1000000,
+				1000000,
+				1
+			],
+			"badLuckDice" : [
+				1000000,
+				1000000,
+				1
+			]
 		}
 	},
-	"depends" :
-	[
-	],
-	"softDepends" :
-	[
+	"depends" : [],
+	"softDepends" : [
 		"zefix"
 	],
-	"conflicts" :
-	[
+	"conflicts" : [
 		"pah3-singleplayer-tournament.pah3-season-20.pah3-season-20-map-01",
 		"pah3-singleplayer-tournament.pah3-season-20.pah3-season-20-map-02",
 		"pah3-singleplayer-tournament.pah3-season-20.pah3-season-20-map-03",
 		"pah3-singleplayer-tournament.pah3-season-20.pah3-season-20-map-05",
 		"tides-of-war"
 	],
-	"changelog" :
-	{
-		"20.0" : [ "initial mod structure for new season" ],
-		"20.4" : [ "Added starting saves" ],
-		"20.5" : [ "Disabled by default after round 5 start" ]
+	"changelog" : {
+		"20.0" : [
+			"initial mod structure for new season"
+		],
+		"20.4" : [
+			"Added starting saves"
+		],
+		"20.5" : [
+			"Disabled by default after round 5 start"
+		]
 	},
-	"compatibility" :
-	{
+	"compatibility" : {
 		"min" : "1.6.7"
 	},
 	"keepDisabled" : true

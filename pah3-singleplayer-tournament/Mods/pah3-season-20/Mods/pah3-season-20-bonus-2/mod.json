@@ -5,40 +5,81 @@
 	"contact" : "Warzyw647 on heroes-themed Discords",
 	"version" : "20.7",
 	"modType" : "Other",
-	"creatures" : [ "config/creatures/waspOP.json", "config/creatures/giantSpecialties.json", "config/creatures/skillChances.json" ],
-	"spells" : [ "config/spells/symbiosisWithHive.json", "config/spells/nerfDispel.json", "config/spells/massWaspSwarmName.json" ],
-	"objects" : [ "config/objects/giantCons.json" ],
-	"settings" :
-	{
-		"heroes" :
-		{
+	"creatures" : [
+		"config/creatures/waspOP.json",
+		"config/creatures/giantSpecialties.json",
+		"config/creatures/skillChances.json"
+	],
+	"spells" : [
+		"config/spells/symbiosisWithHive.json",
+		"config/spells/nerfDispel.json",
+		"config/spells/massWaspSwarmName.json"
+	],
+	"objects" : [
+		"config/objects/giantCons.json"
+	],
+	"settings" : {
+		"heroes" : {
 			"perPlayerOnMapCap" : 12,
 			"perPlayerTotalCap" : 30,
-			"startingStackChances": [ 0, 100, 100]
+			"startingStackChances" : [
+				0,
+				100,
+				100
+			]
 		},
-		"towns" :
-		{
+		"towns" : {
 			"buildingsPerTurnCap" : 2
 		},
-		"combat" :
-		{
-			"goodMoraleDice" : [ 1000000, 1000000, 1 ],
-			"badMoraleDice" : [ 1000000, 1000000, 2 ],
-			"goodLuckDice" : [ 1000000, 1000000, 1 ],
-			"badLuckDice" : [ 1000000, 1000000, 2 ],
+		"combat" : {
+			"goodMoraleDice" : [
+				1000000,
+				1000000,
+				1
+			],
+			"badMoraleDice" : [
+				1000000,
+				1000000,
+				2
+			],
+			"goodLuckDice" : [
+				1000000,
+				1000000,
+				1
+			],
+			"badLuckDice" : [
+				1000000,
+				1000000,
+				2
+			],
 			"layouts" : {
 				"creatureBankRuins" : {
 					"tacticsAllowed" : false,
 					"obstaclesAllowed" : false,
 					"attackerCommander" : 86,
 					"defenderCommander" : 83,
-					"attackerUnits": [ 57, 61, 90, 93, 96, 125, 129 ],
-					"defenderUnits": [ 15, 185, 172, 2, 8, 174, 181 ]
+					"attackerUnits" : [
+						57,
+						61,
+						90,
+						93,
+						96,
+						125,
+						129
+					],
+					"defenderUnits" : [
+						15,
+						185,
+						172,
+						2,
+						8,
+						174,
+						181
+					]
 				}
 			}
 		},
-		"creatures" :
-		{
+		"creatures" : {
 			"weeklyGrowthPercent" : 100,
 			"weeklyGrowthCap" : 10000,
 			"allowRandomSpecialWeeks" : false,
@@ -46,8 +87,7 @@
 			"joiningPercentage" : 50
 		}
 	},
-	"depends" :
-	[
+	"depends" : [
 		"greenhouse-town",
 		"new-monsters-pack",
 		"new-monsters-pack.axolotl-creatures-pack",
@@ -100,12 +140,10 @@
 		"immortal-cultivation-heroes.xianheros2",
 		"tavern-invite"
 	],
-	"softDepends" :
-	[
+	"softDepends" : [
 		"zefix"
 	],
-	"conflicts" :
-	[
+	"conflicts" : [
 		"pah3-singleplayer-tournament.pah3-season-20.pah3-season-20-map-01",
 		"pah3-singleplayer-tournament.pah3-season-20.pah3-season-20-map-02",
 		"pah3-singleplayer-tournament.pah3-season-20.pah3-season-20-map-03",
@@ -136,12 +174,12 @@
 		"combine-grail",
 		"adventure-spells-pack"
 	],
-	"changelog" :
-	{
-		"20.7" : [ "Added bonus map 2 submod" ]
+	"changelog" : {
+		"20.7" : [
+			"Added bonus map 2 submod"
+		]
 	},
-	"compatibility" :
-	{
+	"compatibility" : {
 		"min" : "1.6.7"
 	},
 	"keepDisabled" : false

@@ -1,8 +1,6 @@
 {
-	"core:calh":
-	{
-		"army" :
-		[
+	"core:calh" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -25,10 +23,8 @@
 			}
 		]
 	},
-	"core:fiona":
-	{
-		"army" :
-		[
+	"core:fiona" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -51,10 +47,8 @@
 			}
 		]
 	},
-	"core:ignatius":
-	{
-		"army" :
-		[
+	"core:ignatius" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -77,10 +71,8 @@
 			}
 		]
 	},
-	"core:pyre":
-	{
-		"army" :
-		[
+	"core:pyre" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -103,10 +95,8 @@
 			}
 		]
 	},
-	"core:xeron":
-	{
-		"army" :
-		[
+	"core:xeron" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -129,36 +119,8 @@
 			}
 		]
 	},
-	"core:rashka":
-	{
-		"army" :
-		[
-			{
-				"creature" : "peasant",
-				"min" : 1,
-				"max" : 1
-			},
-			{
-				"creature" : "imp",
-				"min" : 30,
-				"max" : 30
-			},
-			{
-				"creature" : "gog",
-				"min" : 7,
-				"max" : 7
-			},
-			{
-				"creature" : "hellHound",
-				"min" : 5,
-				"max" : 5
-			}
-		]
-	},
-	"core:marius":
-	{
-		"army" :
-		[
+	"core:rashka" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -181,10 +143,8 @@
 			}
 		]
 	},
-	"core:octavia":
-	{
-		"army" :
-		[
+	"core:marius" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -207,10 +167,8 @@
 			}
 		]
 	},
-	"core:nymus":
-	{
-		"army" :
-		[
+	"core:octavia" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -233,10 +191,8 @@
 			}
 		]
 	},
-	"core:ayden":
-	{
-		"army" :
-		[
+	"core:nymus" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -259,10 +215,8 @@
 			}
 		]
 	},
-	"core:xyron":
-	{
-		"army" :
-		[
+	"core:ayden" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -285,10 +239,8 @@
 			}
 		]
 	},
-	"core:axsis":
-	{
-		"army" :
-		[
+	"core:xyron" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -311,10 +263,8 @@
 			}
 		]
 	},
-	"core:olema":
-	{
-		"army" :
-		[
+	"core:axsis" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -337,10 +287,8 @@
 			}
 		]
 	},
-	"core:calid":
-	{
-		"army" :
-		[
+	"core:olema" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -363,10 +311,8 @@
 			}
 		]
 	},
-	"core:ash":
-	{
-		"army" :
-		[
+	"core:calid" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -389,10 +335,8 @@
 			}
 		]
 	},
-	"core:zydar":
-	{
-		"army" :
-		[
+	"core:ash" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
@@ -415,10 +359,32 @@
 			}
 		]
 	},
-	"core:xarfax":
-	{
-		"army" :
-		[
+	"core:zydar" : {
+		"army" : [
+			{
+				"creature" : "peasant",
+				"min" : 1,
+				"max" : 1
+			},
+			{
+				"creature" : "imp",
+				"min" : 30,
+				"max" : 30
+			},
+			{
+				"creature" : "gog",
+				"min" : 7,
+				"max" : 7
+			},
+			{
+				"creature" : "hellHound",
+				"min" : 5,
+				"max" : 5
+			}
+		]
+	},
+	"core:xarfax" : {
+		"army" : [
 			{
 				"creature" : "peasant",
 				"min" : 1,
